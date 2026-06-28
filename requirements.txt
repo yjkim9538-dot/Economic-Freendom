@@ -1,0 +1,8 @@
+streamlit>=1.33
+pandas>=2.1
+openpyxl>=3.1
+xlrd>=2.0
+plotly>=5.20
+python-dateutil>=2.9
+rapidfuzz>=3.6
+pytest>=8.0
